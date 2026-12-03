@@ -17,3 +17,11 @@ Design made by by simantOo [link](https://www.uplabs.com/posts/course-app-free)
 ### Course App Final UI
 
 ![Course Flutter App UI](/course_app.png)
+
+---
+
+## Maintainer
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
